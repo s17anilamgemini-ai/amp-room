@@ -1,5 +1,11 @@
 # AMP ROOM
 
+## 最新稳定版 · 0.18.1 CPU Update 2
+
+[下载 Windows x64 VST3](https://github.com/s17anilamgemini-ai/amp-room/releases/download/v0.18.1%2Bcpu.2/AMP-ROOM-0.18.1-CPU2-Windows-VST3.zip) · [对应源码](https://github.com/s17anilamgemini-ai/amp-room/releases/download/v0.18.1%2Bcpu.2/AMP-ROOM-0.18.1-CPU2-source.zip) · [更新须知与 SHA-256](https://github.com/s17anilamgemini-ai/amp-room/releases/tag/v0.18.1%2Bcpu.2)
+
+这一版降低了 Silver Plate 和内置箱体卷积的 CPU 开销。保留完整箱体 IR、板式混响模态、过采样和原有预设格式。下面提到的 0.18.1 预览版属于旧发布。
+
 **S17AG · Windows x64 VST3 · 0.18.1 预览版**
 
 **从干净 DI 到完整吉他音色。** AMP ROOM 把踏板、音箱、箱体和后置效果放在同一条可调的机架里。先把音箱和箱体定下来，再像搭一套真实器材那样决定哪些效果要放在前面、哪些留到后面。
